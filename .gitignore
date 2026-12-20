@@ -1,0 +1,20 @@
+# Credentials - never commit
+secrets.h
+**/secrets.h
+*.pem
+*.pem.crt
+*.pem.key
+*.key
+*.crt
+
+# Arduino / PlatformIO build output
+build/
+.pio/
+.vscode/
+*.bin
+*.elf
+*.map
+
+# OS files
+.DS_Store
+Thumbs.db
